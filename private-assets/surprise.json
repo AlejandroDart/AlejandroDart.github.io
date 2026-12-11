@@ -5,5 +5,38 @@
   "kicker": "// EASTER EGG DEL CORAZÓN",
   "title": "Para Anita Cárdenas González",
   "message": "Entre tanto código, algoritmos y tecnología, mi mejor coincidencia siempre eres tú. 💙",
-  "caption": "Una sorpresa escondida solo para ti."
+  "caption": "Una sorpresa escondida solo para ti.",
+  "journey": {
+    "stars": [
+      {
+        "label": "La coincidencia",
+        "title": "Mi mejor coincidencia.",
+        "message": "Entre tanto código, algoritmos y tecnología, mi mejor coincidencia siempre eres tú. 💙"
+      },
+      {
+        "label": "Nuestro rincón",
+        "title": "Un universo pequeñito. Solo nuestro.",
+        "message": "Entre todas las cosas que puedo crear, quería que existiera un lugar dedicado a ti. Este rincón lleva tu nombre."
+      },
+      {
+        "label": "Tu luz",
+        "title": "La estrella de este universo.",
+        "message": "Anita, esta es mi forma de recordarte lo especial que eres para mí.",
+        "image": "private-assets/anita.jpg"
+      },
+      {
+        "label": "Lo que viene",
+        "title": "Todavía quedan estrellas por descubrir.",
+        "message": "Este mapa no termina aquí. Me ilusiona todo lo que aún podemos vivir y la historia que podemos seguir escribiendo juntos."
+      }
+    ],
+    "letter": [
+      "Anita:",
+      "Entre tanto código, algoritmos y tecnología, mi mejor coincidencia siempre eres tú. 💙",
+      "Por eso quise hacerte un lugar dentro de mi mundo: un pequeño universo donde cada estrella te recuerde que eres especial para mí.",
+      "Hay cosas que ninguna línea de código alcanza a explicar. Lo que siento por ti es una de ellas. Esta sorpresa es mi manera de acercarme un poquito a decirlo.",
+      "Me ilusiona seguir descubriendo la vida contigo, llenar este cielo de momentos nuestros y escribir juntos lo que viene.",
+      "Con amor,\nAlejandro"
+    ]
+  }
 }
