@@ -26,7 +26,9 @@ Abre la pausa y elige **Mapa** para cambiar de nivel o **Personajes** para cambi
 
 ## 👑 Nivel 3 de Anita · El Rey Tambor
 
-Entre las cascadas del Templo del Sol, un mono gigante custodia al príncipe Alejandro. Cuando levante los puños, espera a que la onda se acerque y salta. Dispara a los plátanos y sal de las marcas rojas antes de que caigan los cocos.
+Entre las cascadas del Templo del Sol, un mono gigante custodia al príncipe Alejandro. El Rey Tambor salta para aplastarte. **Corre fuera de la franja roja** antes de que caiga. Puedes pasar por debajo del rey mientras está en el aire y usar toda la arena.
+
+Después del aterrizaje, el rey golpea el suelo. Espera a que la onda se acerque y salta. Dispara a los plátanos mientras el rey avanza y sal de las marcas rojas antes de que caigan los cocos.
 
 **Cuando se abra el escudo, mantén pulsado el disparo.** Anita apunta al rey aunque retrocedas. Si perdiste vida, busca un corazón al cambiar de fase. En la última fase, prepárate para saltar dos veces.
 
