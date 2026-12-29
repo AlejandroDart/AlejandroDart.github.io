@@ -13,6 +13,12 @@ Elige a **Anita** o a **Alejandro** para abrir su mapa. Toca el **1** para empez
 
 ## 🗺️ Dos rutas de diez niveles
 
+🌴 **Anita** recorre un archipiélago tropical entre palmeras y puentes de madera. Sigue al mono, busca el faro y prepárate para la corona del Rey Tambor. El gatito en escoba te espera en la cuarta isla.
+
+🪐 **Alejandro** avanza por islas de hielo suspendidas sobre una ciudad de neón. El zombi marca Santiago y el Audi frente a las montañas señala el Paso Nevado.
+
+Toca la figura o el número para jugar. Las figuras de los niveles que aún están en preparación son provisionales.
+
 | Nivel | 👮‍♀️ Anita | 💻 Alejandro |
 | --- | --- | --- |
 | 01 · Santiago | Esquiva plátanos y recupera las dos llaves del príncipe. | Consigue la llave del Audi y atraviesa la ciudad tomada por los zombis. |
