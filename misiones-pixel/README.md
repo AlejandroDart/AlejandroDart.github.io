@@ -17,11 +17,18 @@ Elige a **Anita** o a **Alejandro** para abrir su mapa. Toca el **1** para empez
 | --- | --- | --- |
 | 01 · Santiago | Esquiva plátanos y recupera las dos llaves del príncipe. | Consigue la llave del Audi y atraviesa la ciudad tomada por los zombis. |
 | 02 · Se abre al superar el 01 | **Puerto del Sol** · Pisa los trampolines para saltar entre muelles. | **Paso Nevado** · Acelera sobre las flechas turquesas para activar el turbo. |
-| 03 a 10 | Próximamente | Próximamente |
+| 03 · Se abre al superar el 02 | **Templo del Sol** · Desafía al Rey Tambor y libera a Alejandro de su jaula. | Próximamente |
+| 04 a 10 | Próximamente | Próximamente |
 
 ⭐ Cada victoria deja una estrella en el mapa. Puedes repetir un nivel ya superado. Las dos rutas avanzan por separado y se guardan en este navegador si permite el almacenamiento local.
 
 Abre la pausa y elige **Mapa** para cambiar de nivel o **Personajes** para cambiar de protagonista. Al salir de un nivel perderás la partida en curso, pero conservarás los niveles desbloqueados.
+
+## 👑 Nivel 3 de Anita · El Rey Tambor
+
+Entre las cascadas del Templo del Sol, un mono gigante custodia al príncipe Alejandro. Cuando levante los puños, espera a que la onda se acerque y salta. Dispara a los plátanos y sal de las marcas rojas antes de que caigan los cocos.
+
+**Cuando se abra el escudo, mantén pulsado el disparo.** Anita apunta al rey aunque retrocedas. Si perdiste vida, busca un corazón al cambiar de fase. En la última fase, prepárate para saltar dos veces.
 
 ## 🕹️ Versiones individuales del primer nivel
 
