@@ -9,9 +9,21 @@
   <a href="https://alejandrodart.github.io/misiones-pixel/"><strong>▶ JUGAR MISIONES PIXEL</strong></a> · <a href="https://github.com/AlejandroDart/AlejandroDart.github.io/raw/refs/heads/main/misiones-pixel/index.html">Descargar el juego completo</a>
 </p>
 
-Toca a **Anita** o a **Alejandro** para empezar su misión. En el computador también puedes elegir con las flechas y pulsar <kbd>Enter</kbd>. Para cambiar de héroe, abre la pausa y elige **Personajes**. La nueva partida empieza desde cero y cada héroe conserva su récord.
+Elige a **Anita** o a **Alejandro** para abrir su mapa. Toca el **1** para empezar en Santiago. En el computador también puedes elegir con las flechas y pulsar <kbd>Enter</kbd>.
 
-## 🕹️ Las dos misiones
+## 🗺️ Dos rutas de diez niveles
+
+| Nivel | 👮‍♀️ Anita | 💻 Alejandro |
+| --- | --- | --- |
+| 01 · Santiago | Esquiva plátanos y recupera las dos llaves del príncipe. | Consigue la llave del Audi y atraviesa la ciudad tomada por los zombis. |
+| 02 · Se abre al superar el 01 | **Puerto del Sol** · Pisa los trampolines para saltar entre muelles. | **Paso Nevado** · Acelera sobre las flechas turquesas para activar el turbo. |
+| 03 a 10 | Próximamente | Próximamente |
+
+⭐ Cada victoria deja una estrella en el mapa. Puedes repetir un nivel ya superado. Las dos rutas avanzan por separado y se guardan en este navegador si permite el almacenamiento local.
+
+Abre la pausa y elige **Mapa** para cambiar de nivel o **Personajes** para cambiar de protagonista. Al salir de un nivel perderás la partida en curso, pero conservarás los niveles desbloqueados.
+
+## 🕹️ Versiones individuales del primer nivel
 
 <table>
   <tr>
