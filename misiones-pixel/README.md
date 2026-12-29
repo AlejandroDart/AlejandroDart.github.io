@@ -1,13 +1,17 @@
 <p align="center">
-  <img src="./arte/misiones.gif" width="960" alt="Misiones Pixel · Anita y Alejandro frente a la cordillera de Santiago">
+  <a href="https://alejandrodart.github.io/misiones-pixel/"><img src="./arte/misiones.gif" width="960" alt="Misiones Pixel · Anita y Alejandro frente a la cordillera de Santiago"></a>
 </p>
 
 <h1 align="center">¿Quién rescata a quién?</h1>
 
 <p align="center">
   Al atardecer, Anita sale a buscar a Alejandro. Cuando cae la noche, a él le toca rescatarla.<br>
-  <strong>Elige una portada para jugar en el navegador.</strong>
+  <a href="https://alejandrodart.github.io/misiones-pixel/"><strong>▶ JUGAR MISIONES PIXEL</strong></a> · <a href="https://github.com/AlejandroDart/AlejandroDart.github.io/raw/refs/heads/main/misiones-pixel/index.html">Descargar el juego completo</a>
 </p>
+
+Toca a **Anita** o a **Alejandro** para empezar su misión. En el computador también puedes elegir con las flechas y pulsar <kbd>Enter</kbd>. Para cambiar de héroe, abre la pausa y elige **Personajes**. La nueva partida empieza desde cero y cada héroe conserva su récord.
+
+## 🕹️ Las dos misiones
 
 <table>
   <tr>
@@ -49,9 +53,9 @@
 
 ## 💾 Jugar desde un archivo
 
-Cada juego cabe en su propio `index.html`, con los gráficos, los sonidos y los controles incluidos. Descarga el archivo que prefieras y ábrelo en un navegador. Puedes jugar sin instalar dependencias.
+El [archivo principal](./index.html) incluye el selector, las dos misiones, los gráficos y los sonidos. Puedes enviarlo por WhatsApp. Al abrirlo en un navegador que ejecute JavaScript, el juego funciona sin conexión. Las dos portadas de arriba siguen abriendo las versiones individuales.
 
-En iPhone, si WhatsApp solo muestra la vista previa, toca **Jugar** o copia la dirección en Safari. Esa opción necesita conexión a internet.
+En iPhone, si WhatsApp solo muestra la vista previa, toca **Jugar** o abre [Misiones Pixel en Safari](https://alejandrodart.github.io/misiones-pixel/). Esa opción necesita conexión a internet.
 
 <p align="center">
   <strong>♥ ♥ ♥</strong><br>
