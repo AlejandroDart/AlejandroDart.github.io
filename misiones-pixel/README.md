@@ -18,7 +18,8 @@ Elige a **Anita** o a **Alejandro** para abrir su mapa. Toca el **1** para empez
 | 01 · Santiago | Esquiva plátanos y recupera las dos llaves del príncipe. | Consigue la llave del Audi y atraviesa la ciudad tomada por los zombis. |
 | 02 · Se abre al superar el 01 | **Puerto del Sol** · Pisa los trampolines para saltar entre muelles. | **Paso Nevado** · Acelera sobre las flechas turquesas para activar el turbo. |
 | 03 · Se abre al superar el 02 | **Templo del Sol** · Desafía al Rey Tambor y libera a Alejandro de su jaula. | Próximamente |
-| 04 a 10 | Próximamente | Próximamente |
+| 04 · Se abre al superar el 03 | **Patrulla lunar** · Vuela en escoba con tres gatitos hasta el castillo de Alejandro. | Próximamente |
+| 05 a 10 | Próximamente | Próximamente |
 
 ⭐ Cada victoria deja una estrella en el mapa. Puedes repetir un nivel ya superado. Las dos rutas avanzan por separado y se guardan en este navegador si permite el almacenamiento local.
 
@@ -31,6 +32,18 @@ Entre las cascadas del Templo del Sol, un mono gigante custodia al príncipe Ale
 Después del aterrizaje, el rey golpea el suelo. Espera a que la onda se acerque y salta. Dispara a los plátanos mientras el rey avanza y sal de las marcas rojas antes de que caigan los cocos.
 
 **Cuando se abra el escudo, mantén pulsado el disparo.** Anita apunta al rey aunque retrocedas. Si perdiste vida, busca un corazón al cambiar de fase. En la última fase, prepárate para saltar dos veces.
+
+## 🧹 Nivel 4 de Anita · Patrulla lunar
+
+Toca **Subir a la escoba** o pulsa <kbd>X</kbd> para despegar. Tres gatitos te siguen en sus propias escobitas. Sigue las estrellas entre las nubes eléctricas y recoge corazones para recuperar vida.
+
+| Maniobra | Teclado | Celular |
+| --- | --- | --- |
+| Ganar altura | <kbd>↑</kbd> o <kbd>W</kbd> | Mantén **Subir** |
+| Descender | <kbd>↓</kbd> o <kbd>S</kbd> | Mantén **Bajar** |
+| Lanzar magia contra los murciélagos | <kbd>X</kbd> o <kbd>J</kbd> | Mantén **Magia** |
+
+Al soltar las flechas, Anita mantiene la altura. Los tres gatitos se turnan para disparar estrellas mágicas.
 
 ## 🕹️ Versiones individuales del primer nivel
 
